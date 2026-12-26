@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "VaxelDash"
+rootProject.name = "Dash"
 include(":app")
